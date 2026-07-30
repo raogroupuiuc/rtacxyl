@@ -1,2 +1,2 @@
 # rtacxyl
-Temporal transcriptomics on R. toruloides in xylose and acetate conditions
+Temporal transcriptomics on R. toruloides under defined xylose and acetate media.
